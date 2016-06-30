@@ -1,0 +1,1 @@
+Version 1.0 is supposed to be able to create a wizard alike website for online application form.
